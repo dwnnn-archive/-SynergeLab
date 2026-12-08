@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-08T01:22:43.324Z",
+  "scope": "HTML 와이어프레임 UI만 검증. 실제 AI·API·환율·요금·응답속도는 미검증.",
+  "browser": "156.0.8078.79",
+  "sourceSha256": "6a06de53773358baac7f656ed338c0a34de37b8c047ae8dbd6eb89e29e5f12b3",
+  "passed": 13,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "전체 12개 화면 표시",
+      "passed": true
+    },
+    {
+      "name": "심사위원 설명과 현재 구현 범위 표시",
+      "passed": true
+    },
+    {
+      "name": "kiosk 시연 6개 장면과 설명 화면 복귀",
+      "passed": true
+    },
+    {
+      "name": "recovery 시연 5개 장면과 설명 화면 복귀",
+      "passed": true
+    },
+    {
+      "name": "taxi 시연 6개 장면과 설명 화면 복귀",
+      "passed": true
+    },
+    {
+      "name": "시연 이전 장면 이동 및 중간 종료",
+      "passed": true
+    },
+    {
+      "name": "직접 금액 수정 후 결과 재계산",
+      "passed": true
+    },
+    {
+      "name": "한국어 카드 저장과 재열람",
+      "passed": true
+    },
+    {
+      "name": "오류 상태 전환",
+      "passed": true
+    },
+    {
+      "name": "390px 심사위원 설명 화면에 가로 넘침 없음",
+      "passed": true
+    },
+    {
+      "name": "390px 주요 모바일 화면에 가로 넘침 없음",
+      "passed": true
+    },
+    {
+      "name": "모바일 발표자 제어 화면에 가로 넘침 없음",
+      "passed": true
+    },
+    {
+      "name": "브라우저 스크립트 오류 없음",
+      "passed": true
+    }
+  ]
+}
