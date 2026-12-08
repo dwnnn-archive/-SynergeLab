@@ -6,6 +6,7 @@
 
 - [새 컴퓨터·새 대화에서 재시작하기](재시작가이드.md)
 - [개발 계획서](개발계획서.md)
+- [공공 AI 가이드라인 반영 내역](wireframes/가이드라인-반영.md)
 - [와이어프레임 설명](wireframes/README.md)
 - [주요 화면 이미지](wireframes/주요화면.png)
 - [인터랙티브 와이어프레임 HTML](wireframes/index.html) — 내려받아 브라우저에서 열기. GitHub 파일 화면은 실행 화면이 아닙니다.

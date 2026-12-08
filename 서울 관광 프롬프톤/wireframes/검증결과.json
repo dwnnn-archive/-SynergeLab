@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-08T01:22:43.324Z",
+  "checkedAt": "2026-12-08T02:05:34.527Z",
   "scope": "HTML 와이어프레임 UI만 검증. 실제 AI·API·환율·요금·응답속도는 미검증.",
   "browser": "156.0.8078.79",
-  "sourceSha256": "6a06de53773358baac7f656ed338c0a34de37b8c047ae8dbd6eb89e29e5f12b3",
-  "passed": 13,
+  "sourceSha256": "fc020108bed6eaf64f90ceb2e0ab163e35700d476ef724fb0f0fac9a400cc951",
+  "passed": 27,
   "failed": 0,
   "checks": [
     {
@@ -52,6 +52,62 @@
     },
     {
       "name": "모바일 발표자 제어 화면에 가로 넘침 없음",
+      "passed": true
+    },
+    {
+      "name": "진입 시 AI 한계 고지와 사진 없는 대체 경로",
+      "passed": true
+    },
+    {
+      "name": "언어·통화 설정 복귀 시 보존 및 미지원 환산 구분",
+      "passed": true
+    },
+    {
+      "name": "지원하지 않는 질문은 입력 보존과 수정 안내",
+      "passed": true
+    },
+    {
+      "name": "질문 예시는 자동 전송 없이 입력 후 확인",
+      "passed": true
+    },
+    {
+      "name": "분석 중 취소와 오류 재시도에서 목적 보존",
+      "passed": true
+    },
+    {
+      "name": "이동 조건 오류 표시·기존 입력 보존·차종 명시 확인",
+      "passed": true
+    },
+    {
+      "name": "잘못된 금액을 계산하지 않고 필드 오류·초안 보존",
+      "passed": true
+    },
+    {
+      "name": "의견 처리 고지·선택 상태·선택적 사유·수정 경로",
+      "passed": true
+    },
+    {
+      "name": "초기화 취소·확인과 저장 카드 삭제 범위",
+      "passed": true
+    },
+    {
+      "name": "시연 중 초기화 취소 후 다음 장면 계속 진행",
+      "passed": true
+    },
+    {
+      "name": "키보드로 시작·화면 제목 초점·입력·오류 수정",
+      "passed": true
+    },
+    {
+      "name": "입력 레이블·버튼 최소 44px·중복 ID 없음",
+      "passed": true
+    },
+    {
+      "name": "320·390·768px 기본 및 큰 글자 화면 재배치",
+      "passed": true
+    },
+    {
+      "name": "주요 글자·버튼·주의 문구 색상 대비 4.5:1 이상",
       "passed": true
     },
     {
