@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-08T15:27:47.442Z",
+  "checkedAt": "2026-12-08T15:39:44.311Z",
   "scope": "정적 HTTP 서버의 HTML UI만 검증. 실제 AI·API·환율·요금·응답속도·현지화·화면낭독기는 미검증.",
   "notChecked": [
     "file:// 직접 열기는 클라우드 Chromium 관리 정책으로 차단되어 미검증."
   ],
   "browser": "156.0.8078.79",
-  "sourceSha256": "9eed1bb17a829234cea559efed3cc5f2a44425a2cbc52c0b085571dc809d2d77",
+  "sourceSha256": "5e7ef2533d0faf652310ac03b5262ffe73c0e63afceeb43d38735060ee786a64",
   "passed": 28,
   "failed": 0,
   "checks": [

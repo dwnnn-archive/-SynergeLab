@@ -1,0 +1,41 @@
+{
+  "reviewedOn": "2026-12-09",
+  "scope": "UI Bowl의 비로그인 공개 iPhone 소개 스크린샷. 전체 앱 상호작용 검증 아님. 원본 이미지는 결과물에 포함하지 않음.",
+  "references": [
+    {
+      "app": "토스",
+      "catalogDate": "2026-07",
+      "page": "https://uibowl.io/name/%ED%86%A0%EC%8A%A4",
+      "imageId": "cmrttn4t30003l7048h6jcxtg",
+      "imageUrl": "https://d31var7gpnk8lm.cloudfront.net/new-ccf20307-b66e-47b3-9cdf-39028095c2d5/new-22fe7eab-f663-4736-9678-5018f6a4e949/d9248f5a-5a6d-4351-abcc-1a51b0ac008f/Screenshot 0.jpg"
+    },
+    {
+      "app": "토스",
+      "catalogDate": "2026-07",
+      "page": "https://uibowl.io/name/%ED%86%A0%EC%8A%A4",
+      "imageId": "cmrttn4u20005l704vdvqigu2",
+      "imageUrl": "https://d31var7gpnk8lm.cloudfront.net/new-ccf20307-b66e-47b3-9cdf-39028095c2d5/new-97f9c6dc-3b68-4749-a668-502561d06f86/0b59d161-c57b-4b50-91b1-80b72d2d262b/Screenshot 1.jpg"
+    },
+    {
+      "app": "트리플",
+      "catalogDate": "2024-03",
+      "page": "https://uibowl.io/name/%ED%8A%B8%EB%A6%AC%ED%94%8C",
+      "imageId": "cltbi04lg000ekw080c9gvxjg",
+      "imageUrl": "https://d31var7gpnk8lm.cloudfront.net/cltbhquf20000l108l4nk393q/11b6f51a-861c-4ef4-8536-99ddd1427062/460x0w%282%29.png"
+    },
+    {
+      "app": "트리플",
+      "catalogDate": "2024-03",
+      "page": "https://uibowl.io/name/%ED%8A%B8%EB%A6%AC%ED%94%8C",
+      "imageId": "cltbi04lv000gkw08ph3b61jf",
+      "imageUrl": "https://d31var7gpnk8lm.cloudfront.net/cltbhquf20000l108l4nk393q/8beaf12a-8559-4130-bf57-19cc3b0a9e96/460x0w%283%29.png"
+    },
+    {
+      "app": "카카오맵",
+      "catalogDate": "2025-02",
+      "page": "https://uibowl.io/name/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%A7%B5",
+      "imageId": "cm6sxl1xc000bjv0c22f3n3z1",
+      "imageUrl": "https://d31var7gpnk8lm.cloudfront.net/cm6sx374u0003jv0cndciq1vt/2afffb26-e56f-4155-af74-ad906e1781e7/2.png"
+    }
+  ]
+}

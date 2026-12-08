@@ -10,6 +10,7 @@
 - [백엔드에 맞춘 프론트엔드 설계](설계/프론트엔드-연동설계.md)
 - [공공 AI 가이드라인 반영 내역](wireframes/가이드라인-반영.md)
 - [백엔드 설계의 화면 반영표](wireframes/백엔드-설계-반영.md)
+- [UI Bowl 디자인 선택과 적용](wireframes/UI-Bowl-디자인-검토.md)
 - [와이어프레임 설명](wireframes/README.md)
 - [주요 화면 이미지](wireframes/주요화면.png)
 - [인터랙티브 와이어프레임 HTML](wireframes/index.html) — 내려받아 브라우저에서 열기. GitHub 파일 화면은 실행 화면이 아닙니다.
